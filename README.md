@@ -16,7 +16,7 @@
 
 # 📊 GitHub Stats:
 
-[![GitHub Stats Card](https://ghstats.dev/api/card?username=ArianGhaderi99&show_ring=false)](http://github-profile-summary-cards.vercel.app/api/cards/stats?username={ArianGhaderi99}&theme={theme_name})
+
 
 #
 
