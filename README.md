@@ -16,7 +16,7 @@
 
 # 📊 GitHub Stats:
 
-[![ArianGhaderi99's GitHub Stats](https://www.githubstats.tech/api/card?username=ArianGhaderi99&theme=matrix&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=0&show_issues=0&show_contributed=0&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
+<a href="https://www.githubstats.tech"><img alt="ArianGhaderi99's GitHub Stats" src="https://www.githubstats.tech/api/card?username=ArianGhaderi99&theme=matrix&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=0&show_issues=0&show_contributed=0&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>
 
 #
 
